@@ -1,0 +1,35 @@
+{
+  "name": "@testmuai/piece-testmuai",
+  "version": "0.1.0",
+  "type": "commonjs",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "description": "Activepieces piece for TestMu AI (formerly LambdaTest): run KaneAI test runs, drive Browser Cloud sessions and run Agent Testing suites.",
+  "license": "MIT",
+  "homepage": "https://www.testmuai.com/",
+  "keywords": [
+    "activepieces",
+    "activepieces-piece",
+    "testmuai",
+    "lambdatest",
+    "kaneai",
+    "browser-automation",
+    "ai-agent-testing"
+  ],
+  "dependencies": {
+    "@activepieces/pieces-common": "workspace:*",
+    "@activepieces/pieces-framework": "workspace:*",
+    "@activepieces/core-piece-types": "workspace:*",
+    "@activepieces/core-utils": "workspace:*"
+  },
+  "devDependencies": {
+    "tslib": "^2.3.0",
+    "vitest": "5.0.5"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.lib.json && cp package.json dist/",
+    "bundle": "node ../../../../dist/packages/cli/src/index.js pieces bundle",
+    "lint": "eslint 'src/**/*.ts'",
+    "test": "vitest run"
+  }
+}

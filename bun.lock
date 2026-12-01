@@ -9402,6 +9402,20 @@
         "tslib": "^2.3.0",
       },
     },
+    "packages/pieces/community/testmuai": {
+      "name": "@testmuai/piece-testmuai",
+      "version": "0.1.0",
+      "dependencies": {
+        "@activepieces/core-piece-types": "workspace:*",
+        "@activepieces/core-utils": "workspace:*",
+        "@activepieces/pieces-common": "workspace:*",
+        "@activepieces/pieces-framework": "workspace:*",
+      },
+      "devDependencies": {
+        "tslib": "^2.3.0",
+        "vitest": "5.0.5",
+      },
+    },
     "packages/pieces/community/textcortex-ai": {
       "name": "@activepieces/piece-textcortex-ai",
       "version": "0.2.3",

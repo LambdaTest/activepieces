@@ -1420,6 +1420,9 @@
       "@activepieces/piece-telnyx": [
         "packages/pieces/community/telnyx/src/index.ts"
       ],
+      "@testmuai/piece-testmuai": [
+        "packages/pieces/community/testmuai/src/index.ts"
+      ],
       "@activepieces/piece-text-ai": [
         "packages/pieces/community/text-ai/src/index.ts"
       ],
